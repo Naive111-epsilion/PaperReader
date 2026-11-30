@@ -1,0 +1,6 @@
+PyMuPDF==1.26.7
+PySide6-Essentials==6.8.3
+ctranslate2==4.9.1
+sentencepiece==0.2.3
+opencc-python-reimplemented==0.1.7
+pyinstaller==6.22.3
