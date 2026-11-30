@@ -38,3 +38,7 @@ if ((Get-FileHash model/model.bin).Hash -ne 'F24C2BB82368F7DE0196882DE1D8B644D2A
 - engine.py 负责 PDF 文本提取、本地模型推理和缓存。
 - page_layout.py 将译文绘制到原页面位置。
 - PaperReader.spec 定义 Windows 可执行文件的构建方式。
+
+
+有任何问题和建议请联系主播喔，谢谢喵
+邮箱15151866512@163.com，看到就会回复
